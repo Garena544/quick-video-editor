@@ -1,0 +1,10 @@
+[project]
+name = "zoom-highlight-cutter"
+version = "0.1.0"
+description = "Local workflow for creating meeting highlight clips from timestamped subtitles."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

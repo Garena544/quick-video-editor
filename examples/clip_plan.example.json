@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "source_subtitles": "input/meeting.srt",
+  "clips": [
+    {
+      "id": "clip_001",
+      "enabled": true,
+      "title": "客户真正关心的是上线风险",
+      "start": "00:18:12.000",
+      "end": "00:19:05.000",
+      "duration_seconds": 53,
+      "score": 8.5,
+      "reason": "观点完整，适合做一条短视频。",
+      "transcript": "这里放对应片段的逐字稿。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.venv/
+build/
+dist/
+*.egg-info/
